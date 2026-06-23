@@ -71,8 +71,7 @@ if (!empty($student['image'])) {
                                                         <?php if ($sch_setting->father_name) {?>
                                                             <th><?php echo $this->lang->line('father_name'); ?></th>
                                                             <td><?php echo $student['father_name']; ?></td>
-                                                        <?php }
-?>
+                                                        <?php } ?>
                                                         <th><?php echo $this->lang->line('admission_no'); ?></th>
                                                         <td><?php echo $student['admission_no']; ?></td>
                                                     </tr>
@@ -150,12 +149,12 @@ if (empty($student_due_fee) && empty($transport_fees)) {
                                             <th style="width: 10px"><input type="checkbox" id="select_all"/></th>
                                             <th align="left"><?php echo $this->lang->line('fees_group'); ?></th>
                                             <th align="left"><?php echo $this->lang->line('fees_code'); ?></th>
-                                            <th align="left" class="text text-center"><?php echo $this->lang->line('due_date'); ?></th>
+                                            <th align="center" class="text text-center"><?php echo $this->lang->line('due_date'); ?></th>
                                             <th align="left" class="text text-left"><?php echo $this->lang->line('status'); ?></th>
                                             <th class="text text-right"><?php echo $this->lang->line('amount') ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>
-                                            <th class="text text-left"><?php echo $this->lang->line('payment_id'); ?></th>
-                                            <th class="text text-left"><?php echo $this->lang->line('mode'); ?></th>
-                                            <th class="text text-left"><?php echo $this->lang->line('date'); ?></th>
+                                            <th class="text text-center"><?php echo $this->lang->line('payment_id'); ?></th>
+                                            <th class="text text-center"><?php echo $this->lang->line('mode'); ?></th>
+                                            <th class="text text-center"><?php echo $this->lang->line('date'); ?></th>
                                             <th class="text text-right" ><?php echo $this->lang->line('discount'); ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>
                                             <th class="text text-right"><?php echo $this->lang->line('fine'); ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>
                                             <th class="text text-right"><?php echo $this->lang->line('paid'); ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>

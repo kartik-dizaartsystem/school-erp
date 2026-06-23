@@ -27,6 +27,9 @@ $route['librarian/unauthorized'] = 'librarian/librarian/unauthorized';
 $route['404_override'] = 'welcome/show_404';
 
 $route['translate_uri_dashes'] = FALSE;
+
+// Explicit route for chatbot API
+$route['chatbot/get_response'] = 'Chatbot/get_response';
 $route['cron/(:any)'] = 'cron/index/$1';
 
 //======= front url rewriting==========

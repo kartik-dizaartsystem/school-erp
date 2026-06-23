@@ -191,9 +191,9 @@ if ($student['admission_no'] != '') {
                                         <th align="left" class="text text-left"><?php echo $this->lang->line('due_date'); ?></th>
                                         <th align="left" class="text text-left"><?php echo $this->lang->line('status'); ?></th>
                                         <th class="text text-right"><?php echo $this->lang->line('amount') ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>
-                                        <th class="text text-left"><?php echo $this->lang->line('payment_id'); ?></th>
-                                        <th class="text text-left"><?php echo $this->lang->line('mode'); ?></th>
-                                        <th  class="text text-left"><?php echo $this->lang->line('date'); ?></th>
+                                        <th class="text text-center"><?php echo $this->lang->line('payment_id'); ?></th>
+                                        <th class="text text-center"><?php echo $this->lang->line('mode'); ?></th>
+                                        <th class="text text-center"><?php echo $this->lang->line('date'); ?></th>
                                         <th class="text text-right" ><?php echo $this->lang->line('discount'); ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>
                                         <th class="text text-right"><?php echo $this->lang->line('fine'); ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>
                                         <th class="text text-right"><?php echo $this->lang->line('paid'); ?> <span><?php echo "(" . $currency_symbol . ")"; ?></span></th>

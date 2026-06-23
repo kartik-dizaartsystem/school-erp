@@ -22,7 +22,7 @@
             </div>
 
             <div class="chatbot-input">
-                <input type="text" id="user-input" placeholder="Type your question..." autocomplete="off">
+                <input type="hidden" id="student-id" value="<?php echo $this->session->userdata('student_id'); ?>" />
                 <button id="send-button" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
             </div>
         </div>
@@ -412,12 +412,13 @@
             }
 
             // Call API
+            const studentId = document.getElementById('student-id').value;
             const response = await fetch('<?php echo site_url("chatbot/get_response"); ?>', {
                 method: 'POST',
                 headers: {
-                    'Content-Type': 'application/json',
+                    'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({ message: message })
+                body: JSON.stringify({ question: message, student_id: studentId })
             });
 
             if (!response.ok) throw new Error('Request failed');

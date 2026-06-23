@@ -189,7 +189,7 @@ if ($this->session->flashdata('success_msg')) {
 
 <?php $this->load->view('layout/routine_update');?>
 <?php $this->load->view('layout/addon_update');?>
-<?php $this->load->view('chatbot_view');?>
+<?php $this->load->view('includes/chatbot_icon');?>
 <?php  if (($this->module_lib->hasModule('multi_branch') && $this->module_lib->hasActive('multi_branch')) || $this->db->multi_branch)  { ?>
 <?php $this->load->view('layout/multi_branch');?>
 <?php } ?>

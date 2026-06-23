@@ -1,0 +1,155 @@
+Log initialized\n
+
+--- Raw input: {" question\:\What is the capital of France?\,\student_id\:\123\}
+--- JSON decode: 
+
+--- Raw input: {\
+--- JSON decode: 
+
+--- Raw input: {" question\:\What is the capital of France?\,\student_id\:\123\}
+--- JSON decode: 
+
+--- Raw input: {\
+--- JSON decode: 
+
+--- Raw input: {\
+--- JSON decode error: Syntax error
+
+--- Raw input: {
+--- JSON decode error: Syntax error
+
+--- Sanitized raw input: {
+
+--- Raw input: {
+--- JSON decode error: Syntax error
+
+--- Raw input (raw): {\
+
+--- Raw input (sanitized): {\
+--- JSON decode error: Syntax error
+
+--- Raw input (raw): {question:What is the capital of France?,student_id:123}
+
+--- Raw input (sanitized): {question:What is the capital of France?,student_id:123}
+--- JSON decode error after cleaning: Syntax error
+
+--- Raw input (raw): {\
+
+--- Raw input (sanitized): {
+--- JSON decode error after cleaning: Syntax error
+
+--- Raw input (raw): {\
+
+--- Raw input (sanitized): {
+--- JSON decode error after cleaning: Syntax error
+
+--- Raw input (raw): {\
+
+--- Raw input (sanitized): {
+--- JSON decode error after cleaning: Syntax error
+
+--- Raw input (raw): {"question":"What is the capital of France?","student_id":"123"}
+
+--- Raw input (sanitized): {"question":"What is the capital of France?","student_id":"123"}
+--- JSON decode: Array
+(
+    [question] => What is the capital of France?
+    [student_id] => 123
+)
+
+
+=== New request @ 2026-06-19T12:41:04+02:00 ===
+Prompt sent: What is the capital of France?
+Full payload: {"model":"gpt-4o-mini","messages":[{"role":"system","content":"You are a knowledgeable school assistant. **Answer ONLY the user's question**. Do NOT prepend any generic introduction, capability list, or \u201cI can help \u2026\u201d text."},{"role":"user","content":"What is the capital of France?"}],"temperature":0.7}
+
+--- Raw input (raw): {"question":"What is the capital of France?","student_id":"123"}
+
+--- Raw input (sanitized): {"question":"What is the capital of France?","student_id":"123"}
+--- JSON decode: Array
+(
+    [question] => What is the capital of France?
+    [student_id] => 123
+)
+
+
+--- Raw input (raw): {"question":"What is my tuition fee?","student_id":"123"}
+
+--- Raw input (sanitized): {"question":"What is my tuition fee?","student_id":"123"}
+--- JSON decode: Array
+(
+    [question] => What is my tuition fee?
+    [student_id] => 123
+)
+
+
+--- Raw input (raw): {"question":"what is my tution fees?"}
+
+--- Raw input (sanitized): {"question":"what is my tution fees?"}
+--- JSON decode: Array
+(
+    [question] => what is my tution fees?
+)
+
+
+--- Raw input (raw): {"question":"whats the studnt name?"}
+
+--- Raw input (sanitized): {"question":"whats the studnt name?"}
+--- JSON decode: Array
+(
+    [question] => whats the studnt name?
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"where is my profile"}
+
+--- Raw input (sanitized): {"question":"where is my profile"}
+--- JSON decode: Array
+(
+    [question] => where is my profile
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"what subject in the database"}
+
+--- Raw input (sanitized): {"question":"what subject in the database"}
+--- JSON decode: Array
+(
+    [question] => what subject in the database
+)
+
+
+--- Raw input (raw): {"question":"give me"}
+
+--- Raw input (sanitized): {"question":"give me"}
+--- JSON decode: Array
+(
+    [question] => give me
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}

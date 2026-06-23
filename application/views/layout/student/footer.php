@@ -2,7 +2,7 @@
     &copy;  <?php echo date('Y'); ?>
     <?php echo $this->customlib->getAppName(); ?> <?php echo $this->customlib->getAppVersion(); ?>
 </footer>
-<?php $this->load->view('chatbot_view');?>
+<?php $this->load->view('includes/chatbot_icon');?>
 <div class="control-sidebar-bg"></div>
 </div>
 <script>

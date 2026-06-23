@@ -5,6 +5,10 @@ class Assessment extends CI_Controller {
 
     public function __construct() {
         parent::__construct();
+        error_reporting(E_ALL);
+        ini_set('display_errors', 1);
+        $this->load->database();
+        $this->load->model('setting_model');
         $this->load->model('assessment_model');
         $this->load->model('teacher_model');
         $this->load->model('subject_model');

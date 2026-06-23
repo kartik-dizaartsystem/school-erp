@@ -565,9 +565,8 @@
             }
             
             
-            // For other questions, use Gemini API (replace with your actual API key)
-            const apiKey = "AIzaSyA90MNxC9K8aOh9u9sRHpHba55pfDK2QoM"; // Replace with your Gemini API key
-            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${apiKey}`;
+            // For other questions, use Backend API
+            const apiUrl = '<?php echo base_url(); ?>Chatbot/get_response';
             
             try {
                 const response = await fetch(apiUrl, {
@@ -576,40 +575,20 @@
                         "Content-Type": "application/json"
                     },
                     body: JSON.stringify({
-                        contents: [{
-                            parts: [{
-                                text: `You are a helpful school assistant that provides clear, accurate explanations for all academic subjects. 
-                                For math and science questions, include relevant formulas when applicable. For literature questions, provide analysis and context. 
-                                For history questions, give accurate dates and explanations. Always format your responses with proper spacing and clarity.
-                                
-                                User question: ${message}`
-                            }]
-                        }],
-                        generationConfig: {
-                            temperature: 0.7,
-                            maxOutputTokens: 1000,
-                            topP: 0.8,
-                            topK: 40
-                        }
+                        question: message
                     })
                 });
 
                 if (!response.ok) {
-                    const errorData = await response.json();
-                    throw new Error(errorData.error?.message || "API request failed");
+                    throw new Error("API request failed");
                 }
                 
                 const data = await response.json();
-                return data.candidates[0].content.parts[0].text;
+                return data.response || "Sorry, I couldn't understand that.";
             } catch (error) {
-                console.error("Gemini API Error:", error);
+                console.error("API Error:", error);
                 // Fallback to a simple response if API fails
-                return "I can help with that! Here's what I know:\n\n" + 
-                       "For math questions, I can explain concepts like algebra, geometry, calculus, and provide formulas.\n" +
-                       "For science, I can cover physics, chemistry, biology topics with relevant laws and principles.\n" +
-                       "For literature, I can analyze texts, explain themes, and discuss authors.\n" +
-                       "For history, I can provide historical context, dates, and significance of events.\n\n" +
-                       "Could you please ask your question in a bit more detail?";
+                return "I'm having trouble connecting right now. Please try again later.";
             }
         }
 

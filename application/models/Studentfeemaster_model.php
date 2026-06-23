@@ -247,7 +247,7 @@ class Studentfeemaster_model extends MY_Model
                 $student_fees_master_id = $result_value->id;
                 $result_value->fees     = $this->getDueFeeByFeeSessionGroup($fee_session_group_id, $student_fees_master_id);
 
-                if ($result_value->is_system != 0) {
+                if ($result_value->is_system != 0 && isset($result_value->fees[0])) {
                     $result_value->fees[0]->amount = $result_value->amount;
                 }
 
@@ -294,7 +294,7 @@ class Studentfeemaster_model extends MY_Model
                 $student_fees_master_id = $result_value->id;
                 $result_value->fees     = $this->getDueFeeByFeeSessionGroup($fee_session_group_id, $student_fees_master_id);
 
-                if ($result_value->is_system != 0) {
+                if ($result_value->is_system != 0 && isset($result_value->fees[0])) {
                     $result_value->fees[0]->amount = $result_value->amount;
                 }
             }
@@ -366,7 +366,7 @@ class Studentfeemaster_model extends MY_Model
                 }
 
 
-                if ($result_value->is_system != 0) {
+                if ($result_value->is_system != 0 && isset($result_value->fees->{"0"})) {
                     // $result_value->fees[0]->amount = $result_value->amount;
                     $result_value->fees->{"0"}->{'amount'} = $result_value->amount;
                 }
@@ -1082,7 +1082,7 @@ class Studentfeemaster_model extends MY_Model
                 $student_fees_master_id = $result_value->id;
                 $result_value->fees     = $this->getDueFeeByFeeSessionGroup($fee_session_group_id, $student_fees_master_id);
 
-                if ($result_value->is_system != 0) {
+                if ($result_value->is_system != 0 && isset($result_value->fees[0])) {
                     $result_value->fees[0]->amount = $result_value->amount;
                 }
             }
