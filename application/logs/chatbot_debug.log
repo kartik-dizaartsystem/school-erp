@@ -153,3 +153,539 @@ OpenAI API Error: HTTP 401, Response: {
   },
   "status": 401
 }
+
+--- Raw input (raw): {"question":"what is the fees"}
+
+--- Raw input (sanitized): {"question":"what is the fees"}
+--- JSON decode: Array
+(
+    [question] => what is the fees
+)
+
+
+--- Raw input (raw): {"question":"my profile"}
+
+--- Raw input (sanitized): {"question":"my profile"}
+--- JSON decode: Array
+(
+    [question] => my profile
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"timetable"}
+
+--- Raw input (sanitized): {"question":"timetable"}
+--- JSON decode: Array
+(
+    [question] => timetable
+)
+
+
+--- Raw input (raw): {"question":"grades"}
+
+--- Raw input (sanitized): {"question":"grades"}
+--- JSON decode: Array
+(
+    [question] => grades
+)
+
+
+--- Raw input (raw): {"question":"fees"}
+
+--- Raw input (sanitized): {"question":"fees"}
+--- JSON decode: Array
+(
+    [question] => fees
+)
+
+
+--- Raw input (raw): {"question":"fees"}
+
+--- Raw input (sanitized): {"question":"fees"}
+--- JSON decode: Array
+(
+    [question] => fees
+)
+
+
+--- Raw input (raw): {"question":"class timetable"}
+
+--- Raw input (sanitized): {"question":"class timetable"}
+--- JSON decode: Array
+(
+    [question] => class timetable
+)
+
+
+--- Raw input (raw): {"question":"subjects"}
+
+--- Raw input (sanitized): {"question":"subjects"}
+--- JSON decode: Array
+(
+    [question] => subjects
+)
+
+
+--- Raw input (raw): {"question":"how many subjects"}
+
+--- Raw input (sanitized): {"question":"how many subjects"}
+--- JSON decode: Array
+(
+    [question] => how many subjects
+)
+
+
+--- Raw input (raw): {"question":"dfgfbnbdfvdc"}
+
+--- Raw input (sanitized): {"question":"dfgfbnbdfvdc"}
+--- JSON decode: Array
+(
+    [question] => dfgfbnbdfvdc
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"htgsdfgh"}
+
+--- Raw input (sanitized): {"question":"htgsdfgh"}
+--- JSON decode: Array
+(
+    [question] => htgsdfgh
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"cfhgcfxdzxbhvcxhgvcfx"}
+
+--- Raw input (sanitized): {"question":"cfhgcfxdzxbhvcxhgvcfx"}
+--- JSON decode: Array
+(
+    [question] => cfhgcfxdzxbhvcxhgvcfx
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"dxfcjhvgcxc"}
+
+--- Raw input (sanitized): {"question":"dxfcjhvgcxc"}
+--- JSON decode: Array
+(
+    [question] => dxfcjhvgcxc
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"xgfcgvhjkjhbvgcf"}
+
+--- Raw input (sanitized): {"question":"xgfcgvhjkjhbvgcf"}
+--- JSON decode: Array
+(
+    [question] => xgfcgvhjkjhbvgcf
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"dxfghhjghcfxdxjhb"}
+
+--- Raw input (sanitized): {"question":"dxfghhjghcfxdxjhb"}
+--- JSON decode: Array
+(
+    [question] => dxfghhjghcfxdxjhb
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question": "what are my subjects", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "what are my subjects", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => what are my subjects
+    [student_id] => 1
+)
+
+
+--- Raw input (raw): {"question": "what are my subjects", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "what are my subjects", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => what are my subjects
+    [student_id] => 1
+)
+
+
+--- Raw input (raw): {"question":"fees"}
+
+--- Raw input (sanitized): {"question":"fees"}
+--- JSON decode: Array
+(
+    [question] => fees
+)
+
+
+--- Raw input (raw): {"question":"subject names ?"}
+
+--- Raw input (sanitized): {"question":"subject names ?"}
+--- JSON decode: Array
+(
+    [question] => subject names ?
+)
+
+
+--- Raw input (raw): {"question":"how many subject did student study?"}
+
+--- Raw input (sanitized): {"question":"how many subject did student study?"}
+--- JSON decode: Array
+(
+    [question] => how many subject did student study?
+)
+
+
+--- Raw input (raw): {"question": "how many subjects do I have", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "how many subjects do I have", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => how many subjects do I have
+    [student_id] => 1
+)
+
+
+--- Raw input (raw): {"question": "who is my class teacher", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "who is my class teacher", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => who is my class teacher
+    [student_id] => 1
+)
+
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question": "show my profile", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "show my profile", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => show my profile
+    [student_id] => 1
+)
+
+--- Detected category: profile for question: show my profile
+
+--- Raw input (raw): {"question": "who is my class teacher", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "who is my class teacher", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => who is my class teacher
+    [student_id] => 1
+)
+
+--- Detected category: teacher for question: who is my class teacher
+
+--- Raw input (raw): {"question": "show my homework", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "show my homework", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => show my homework
+    [student_id] => 1
+)
+
+--- Detected category: homework for question: show my homework
+
+--- Raw input (raw): {"question": "any notices", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "any notices", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => any notices
+    [student_id] => 1
+)
+
+--- Detected category: notice for question: any notices
+
+--- Raw input (raw): {"question": "show my attendance", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "show my attendance", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => show my attendance
+    [student_id] => 1
+)
+
+--- Detected category: attendance for question: show my attendance
+
+--- Raw input (raw): {"question": "what is my class", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "what is my class", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => what is my class
+    [student_id] => 1
+)
+
+--- Detected category: class_info for question: what is my class
+
+--- Raw input (raw): {"question": "help", "student_id": "1"}
+
+--- Raw input (sanitized): {"question": "help", "student_id": "1"}
+--- JSON decode: Array
+(
+    [question] => help
+    [student_id] => 1
+)
+
+--- Detected category: help for question: help
+
+--- Raw input (raw): {"question":"syllabus"}
+
+--- Raw input (sanitized): {"question":"syllabus"}
+--- JSON decode: Array
+(
+    [question] => syllabus
+)
+
+--- Detected category: subject for question: syllabus
+
+--- Raw input (raw): {"question":"subject names"}
+
+--- Raw input (sanitized): {"question":"subject names"}
+--- JSON decode: Array
+(
+    [question] => subject names
+)
+
+--- Detected category: subject for question: subject names
+
+--- Raw input (raw): {"question":"fees"}
+
+--- Raw input (sanitized): {"question":"fees"}
+--- JSON decode: Array
+(
+    [question] => fees
+)
+
+--- Detected category: fee for question: fees
+
+--- Raw input (raw): {"question":"bjnb"}
+
+--- Raw input (sanitized): {"question":"bjnb"}
+--- JSON decode: Array
+(
+    [question] => bjnb
+)
+
+--- Detected category: general for question: bjnb
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"fees"}
+
+--- Raw input (sanitized): {"question":"fees"}
+--- JSON decode: Array
+(
+    [question] => fees
+)
+
+--- Detected category: fee for question: fees
+
+--- Raw input (raw): {"question":"school information"}
+
+--- Raw input (sanitized): {"question":"school information"}
+--- JSON decode: Array
+(
+    [question] => school information
+)
+
+--- Detected category: general for question: school information
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"school information"}
+
+--- Raw input (sanitized): {"question":"school information"}
+--- JSON decode: Array
+(
+    [question] => school information
+)
+
+--- Detected category: general for question: school information
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"school information"}
+
+--- Raw input (sanitized): {"question":"school information"}
+--- JSON decode: Array
+(
+    [question] => school information
+)
+
+--- Detected category: general for question: school information
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"let me know the process"}
+
+--- Raw input (sanitized): {"question":"let me know the process"}
+--- JSON decode: Array
+(
+    [question] => let me know the process
+)
+
+--- Detected category: general for question: let me know the process
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+
+--- Raw input (raw): {"question":"fees"}
+
+--- Raw input (sanitized): {"question":"fees"}
+--- JSON decode: Array
+(
+    [question] => fees
+)
+
+--- Detected category: fee for question: fees
+
+--- Raw input (raw): {"question":"attendance"}
+
+--- Raw input (sanitized): {"question":"attendance"}
+--- JSON decode: Array
+(
+    [question] => attendance
+)
+
+--- Detected category: attendance for question: attendance
+
+--- Raw input (raw): {"question":"how may i proceed"}
+
+--- Raw input (sanitized): {"question":"how may i proceed"}
+--- JSON decode: Array
+(
+    [question] => how may i proceed
+)
+
+--- Detected category: general for question: how may i proceed
+OpenAI API Error: HTTP 0, Response: 
+
+--- Raw input (raw): {"question":"how am i work"}
+
+--- Raw input (sanitized): {"question":"how am i work"}
+--- JSON decode: Array
+(
+    [question] => how am i work
+)
+
+--- Detected category: general for question: how am i work
+OpenAI API Error: HTTP 401, Response: {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************iF0A. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}

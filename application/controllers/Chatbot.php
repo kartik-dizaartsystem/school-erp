@@ -72,6 +72,8 @@ class Chatbot extends CI_Controller
         // Detection logic: decide if the question is about school data or general query
         $category = $this->detect_category($question);
         
+        error_log("--- Detected category: " . $category . " for question: " . $question . "\n", 3, $logFile);
+
         if ($category !== 'general') {
             $this->load->model('School_data_model');
             $answer = $this->School_data_model->get_answer($question, $category, $student_id);
@@ -121,23 +123,121 @@ class Chatbot extends CI_Controller
             }
         }
 
-        $fallback = 'I’m sorry, I can only provide information that is stored in the school database. Please ask a question about fees, attendance, grades, timetables, or subjects.';
+        $fallback = "I can help you with the following school information:\n\n"
+            . "📚 **Subjects** - your enrolled subjects\n"
+            . "💰 **Fees** - fee details & payments\n"
+            . "📅 **Attendance** - your attendance record\n"
+            . "📝 **Homework** - pending assignments\n"
+            . "🏫 **Class Info** - your class & section\n"
+            . "👨‍🏫 **Teachers** - your class teacher\n"
+            . "📊 **Exams** - upcoming exams & results\n"
+            . "📋 **Timetable** - class schedule\n"
+            . "📢 **Notices** - school announcements\n"
+            . "📖 **Library** - issued books\n"
+            . "🚌 **Transport** - bus route info\n"
+            . "🎉 **Events** - upcoming events\n"
+            . "👤 **Profile** - your personal info\n\n"
+            . "Try asking something like \"show my homework\" or \"who is my class teacher?\"";
         die(json_encode(['response' => $fallback]));
     }
 
     /**
      * Detect the likely data category from the user's question.
-     * Simple keyword based detection – extend as needed.
+     * Comprehensive keyword-based detection covering all school data areas.
      */
     private function detect_category(string $question): string
     {
         $q = strtolower($question);
-        if (strpos($q, 'fee') !== false || strpos($q, 'payment') !== false) return 'fee';
-        if (strpos($q, 'attendance') !== false) return 'attendance';
-        if (strpos($q, 'grade') !== false || strpos($q, 'mark') !== false) return 'grade';
-        if (strpos($q, 'timetable') !== false || strpos($q, 'schedule') !== false) return 'timetable';
-        if (strpos($q, 'subject') !== false) return 'subject';
+
+        // --- Fee / Payment ---
+        if (preg_match('/\b(fee|fees|payment|tuition|dues|paid|unpaid|balance|deposit|invoice|receipt|billing|bill)\b/', $q)) {
+            return 'fee';
+        }
+
+        // --- Attendance ---
+        if (preg_match('/\b(attendance|absent|present|leave|absent days|present days|how many days)\b/', $q)) {
+            // Distinguish "leave application" from attendance
+            if (preg_match('/\b(apply.*leave|leave.*apply|leave.*request|leave.*application|leave.*status)\b/', $q)) {
+                return 'leave';
+            }
+            return 'attendance';
+        }
+
+        // --- Homework / Assignment ---
+        if (preg_match('/\b(homework|home work|assignment|pending work|daily work|submission|submit date|due date)\b/', $q)) {
+            return 'homework';
+        }
+
+        // --- Exam / Test / Results ---
+        if (preg_match('/\b(exam|exams|examination|test|quiz|result|results|marks|score|scorecard|marksheet|pass|fail|grade|grades|report card|rank)\b/', $q)) {
+            return 'exam';
+        }
+
+        // --- Timetable / Schedule ---
+        if (preg_match('/\b(timetable|time table|schedule|class schedule|period|periods|routine|today class|tomorrow class|which period|what period)\b/', $q)) {
+            return 'timetable';
+        }
+
+        // --- Subject ---
+        if (preg_match('/\b(subject|subjects|course|courses|what do i study|what am i studying|how many subject|syllabus|curriculum|lesson)\b/', $q)) {
+            return 'subject';
+        }
+
+        // --- Teacher / Staff ---
+        if (preg_match('/\b(teacher|teachers|class teacher|who teaches|staff|faculty|sir|mam|madam|principal|instructor|teaches me|my teacher)\b/', $q)) {
+            return 'teacher';
+        }
+
+        // --- Class / Section info ---
+        if (preg_match('/\b(my class|which class|what class|class info|section|which section|classmate|class strength|how many student|students in my class|roll number|roll no|admission number|admission no)\b/', $q)) {
+            return 'class_info';
+        }
+
+        // --- Student Profile ---
+        if (preg_match('/\b(my profile|my info|my information|my detail|my details|my name|my email|my phone|my address|my dob|my birthday|date of birth|about me|my data|my record|my admission|personal info|personal detail|father name|mother name|guardian|parent)\b/', $q)) {
+            return 'profile';
+        }
+
+        // --- Notice / Announcement ---
+        if (preg_match('/\b(notice|notices|announcement|announcements|notification|notifications|bulletin|circular|news|update|updates|what\'s new|whats new)\b/', $q)) {
+            return 'notice';
+        }
+
+        // --- Events ---
+        if (preg_match('/\b(event|events|function|celebration|sports day|annual day|activity|activities|upcoming event|school event|calendar)\b/', $q)) {
+            return 'event';
+        }
+
+        // --- Library / Books ---
+        if (preg_match('/\b(library|book|books|issued book|return book|reading|borrow|borrowed|book issue|due return|library card)\b/', $q)) {
+            return 'library';
+        }
+
+        // --- Transport ---
+        if (preg_match('/\b(transport|bus|vehicle|route|driver|bus route|bus number|bus no|pick up|pickup|drop|school bus|van)\b/', $q)) {
+            return 'transport';
+        }
+
+        // --- Hostel ---
+        if (preg_match('/\b(hostel|room|dormitory|boarding|room number|room no|hostel room|hostel fee)\b/', $q)) {
+            return 'hostel';
+        }
+
+        // --- Leave ---
+        if (preg_match('/\b(leave|leave apply|leave application|sick leave|casual leave)\b/', $q)) {
+            return 'leave';
+        }
+
+        // --- Online Exam ---
+        if (preg_match('/\b(online exam|online test|online quiz|mcq|objective)\b/', $q)) {
+            return 'online_exam';
+        }
+
+        // --- Help ---
+        if (preg_match('/\b(help|what can you do|what can i ask|menu|options|features|commands)\b/', $q)) {
+            return 'help';
+        }
+
         return 'general';
     }
 }
-
